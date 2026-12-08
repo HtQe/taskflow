@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskFlow Board</title>
+  <link rel="stylesheet" href="board.css">
+</head>
+<body>
+  <header>
+    <h1>TaskFlow Board</h1>
+    <form id="form">
+      <input id="title" placeholder="New task" maxlength="100" required>
+      <select id="priority">
+        <option value="high">high</option>
+        <option value="medium" selected>medium</option>
+        <option value="low">low</option>
+      </select>
+      <button>Add</button>
+    </form>
+  </header>
+  <main id="board">
+    <section class="column" data-status="todo"><h2>To Do <span></span></h2><div class="cards"></div></section>
+    <section class="column" data-status="doing"><h2>In Progress <span></span></h2><div class="cards"></div></section>
+    <section class="column" data-status="done"><h2>Done <span></span></h2><div class="cards"></div></section>
+  </main>
+  <script src="board.js"></script>
+</body>
+</html>
